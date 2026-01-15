@@ -1,0 +1,139 @@
+body {
+    background: #111;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* 시작 화면 스타일 */
+#start-screen {
+    text-align: center;
+    position: absolute;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.9);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #fff;
+    letter-spacing: 5px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #aaa;
+    margin-bottom: 50px;
+}
+
+#start-btn {
+    padding: 15px 40px;
+    font-size: 1.5rem;
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.3s;
+}
+
+#start-btn:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 15px #fff;
+}
+
+.instructions {
+    margin-top: 40px;
+    color: #888;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+/* 게임 컨테이너 (숨김 처리용 클래스) */
+.hidden {
+    display: none !important;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* 메인 게임 레이아웃 */
+#game-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background: #000;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+    opacity: 0; /* 페이드인 효과를 위해 0부터 시작 */
+    transition: opacity 2s ease-in;
+}
+
+#left-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 250px;
+}
+
+canvas {
+    border: 2px solid #fff;
+    background-color: #000;
+    display: block;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+#score-box, #story-box {
+    border: 1px solid #555;
+    padding: 15px;
+    background: #0a0a0a;
+}
+
+#score-box h2, #story-box h2 {
+    margin-top: 0;
+    font-size: 1.2em;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+    color: #ccc;
+}
+
+#score {
+    font-size: 2em;
+    text-align: right;
+    color: #fff;
+    text-shadow: 0 0 5px #fff;
+}
+
+#story-box {
+    flex-grow: 1;
+    margin-top: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+#story-text {
+    height: 250px;
+    overflow-y: auto;
+    font-size: 0.9em;
+    line-height: 1.4;
+    color: #ddd;
+    /* 스크롤바 숨기기 */
+    scrollbar-width: none; 
+}
+
+#story-text::-webkit-scrollbar {
+    display: none; 
+}

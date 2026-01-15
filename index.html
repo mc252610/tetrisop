@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Tetris: The Ruin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen">
+        <h1 class="title">TETRIS: THE RUIN</h1>
+        <p class="subtitle">폐허 속, 잊혀진 기록을 찾아서</p>
+        <button id="start-btn">시스템 가동</button>
+        <div class="instructions">
+            <p>[조작 방법]</p>
+            <p>← → : 이동</p>
+            <p>↑ / W / X : 회전</p>
+            <p>↓ : 빠르게 내리기</p>
+            <p>마우스 우클릭 : 일시정지 (시스템 간섭)</p>
+        </div>
+    </div>
+
+    <div id="game-container" class="hidden">
+        <div id="left-panel">
+            <div id="score-box">
+                <h2>COLLECTED</h2>
+                <div id="score">0</div>
+            </div>
+            <div id="story-box">
+                <h2>SYSTEM LOG</h2>
+                <div id="story-text"></div>
+            </div>
+        </div>
+        <canvas id="tetris" width="240" height="400"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
